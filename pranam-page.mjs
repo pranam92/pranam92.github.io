@@ -1910,8 +1910,145 @@ var team_default = [
   }
 ];
 
-// app/page.tsx
+// app/publications.json
+var publications_default = [
+  {
+    id: "snooppi",
+    name: "SNOOPPI",
+    title: "SNOOPPI: a sequence-normalized database of on- and off-target protein-protein interactions",
+    authors: "Sophia Vincoff and ",
+    venue: "Bioinformatics, 2026",
+    paper: "https://doi.org/10.1093/bioinformatics/btag736",
+    code: "https://huggingface.co/datasets/ChatterjeeLab/SNOOPPI",
+    animated: true
+  },
+  {
+    id: "allogen",
+    name: "AlloGen",
+    title: "AlloGen: Conformation-Selective Binder Design with Differential State Scoring",
+    authors: "H. Cao, A. Pal, S. Kimura, Y. Kim, J. Zhang, P. A. Heng and ",
+    venue: "NeurIPS 2026",
+    paper: "https://openreview.net/forum?id=bTUx4Fn7Ul",
+    code: "https://huggingface.co/ChatterjeeLab/AlloGen",
+    animated: true
+  },
+  {
+    id: "entangledsbm",
+    name: "EntangledSBM",
+    title: "Entangled Schr\xF6dinger Bridge Matching",
+    authors: "Sophia Tang, Yinuo Zhang and ",
+    venue: "NeurIPS 2026",
+    paper: "https://openreview.net/forum?id=eVo3hEvMmt",
+    code: "https://huggingface.co/ChatterjeeLab/EntangledSBM",
+    animated: true
+  },
+  {
+    id: "cupofmoca",
+    name: "CupOFMoCA",
+    title: "CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly",
+    authors: "R. Zhang, Z. Li, J. Gu and ",
+    venue: "NeurIPS 2026",
+    paper: "https://openreview.net/forum?id=629AZsasM7",
+    code: "https://huggingface.co/ChatterjeeLab/CupOFMoCA",
+    animated: true
+  },
+  {
+    id: "pcomole",
+    name: "pCoMole",
+    title: "pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows",
+    authors: "T. Chen, M. Holsman, L. Zhao, Y. Zhang and ",
+    venue: "NeurIPS 2026",
+    paper: "https://openreview.net/forum?id=IUuHJ0x69N",
+    code: "https://huggingface.co/ChatterjeeLab/pCoMole",
+    animated: true
+  },
+  {
+    id: "expanding-flow-maps",
+    name: "Expanding Flow Maps",
+    title: "Expanding Flow Maps",
+    authors: "Sophia Tang and ",
+    venue: "NeurIPS 2026",
+    paper: "https://openreview.net/forum?id=3aX1lzdpqZ",
+    code: "https://github.com/sophtang/ExpandingFlowMaps",
+    animated: true
+  },
+  {
+    id: "td3b",
+    name: "TD3B",
+    title: "TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation",
+    authors: "H. Cao, A. Pal, S. Tang, Y. Zhang, J. Zhang, P. A. Heng and ",
+    venue: "ICML 2026",
+    award: "Spotlight",
+    paper: "https://arxiv.org/abs/2605.09810",
+    code: "https://huggingface.co/ChatterjeeLab/TD3B",
+    animated: true
+  },
+  {
+    id: "peptiverse",
+    name: "PeptiVerse",
+    title: "PeptiVerse: A unified platform for therapeutic peptide property prediction",
+    authors: "Y. Zhang, S. Tang, T. Chen, E. Mahood, S. Vincoff and ",
+    venue: "Nature Communications, 2026",
+    paper: "https://www.nature.com/articles/s41467-026-74167-w",
+    code: "https://huggingface.co/ChatterjeeLab/PeptiVerse",
+    animated: true
+  },
+  {
+    id: "branchsbm",
+    name: "BranchSBM",
+    title: "Branched Schr\xF6dinger Bridge Matching",
+    authors: "Sophia Tang, Yinuo Zhang, Alexander Tong and ",
+    venue: "ICLR 2026",
+    paper: "https://openreview.net/forum?id=ctq8BfUXWz",
+    code: "https://huggingface.co/ChatterjeeLab/BranchSBM",
+    animated: true
+  },
+  {
+    id: "pepmlm",
+    name: "PepMLM",
+    title: "Target sequence-conditioned design of peptide binders using masked language modeling",
+    authors: "T. Chen, Z. Quinn, M. Dumas, \u2026, ",
+    venue: "Nature Biotechnology, 2026",
+    paper: "https://www.nature.com/articles/s41587-025-02761-2",
+    code: "https://huggingface.co/ChatterjeeLab/PepMLM-650M",
+    animated: false
+  }
+];
+
+// app/Publications.tsx
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
+function Publications() {
+  return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "publications-panel", "aria-labelledby": "publications-heading", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("header", { className: "publications-header", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "publications-heading", children: "Recent Publications" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "motion-toggle", type: "button", "aria-pressed": "false", hidden: true, children: "Pause animations" })
+    ] }),
+    /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "publications-scroll", tabIndex: 0, role: "region", "aria-label": "Recent publications, scroll to browse all ten papers", children: publications_default.map((paper) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", { className: "publication", "data-paper": paper.id, children: [
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "publication-preview", href: paper.paper, target: "_blank", rel: "noreferrer", "aria-label": `Read ${paper.name}`, children: paper.animated ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("video", { "data-src": `/papers/${paper.id}.mp4`, poster: `/papers/${paper.id}.jpg`, muted: true, loop: true, playsInline: true, preload: "none", "aria-label": `${paper.name} research animation` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: `/papers/${paper.id}.jpg`, alt: `${paper.name} research overview`, loading: "lazy" }) }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "publication-info", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "publication-title-row", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: paper.paper, target: "_blank", rel: "noreferrer", children: paper.title }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "publication-logo", src: `/papers/${paper.id}-logo.png`, alt: "", loading: "lazy", width: "44", height: "44" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "publication-authors", children: [
+          paper.authors,
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("strong", { children: "Pranam Chatterjee" })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "publication-venue", children: [
+          paper.venue,
+          paper.award && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "publication-award", children: paper.award })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "publication-links", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: paper.paper, target: "_blank", rel: "noreferrer", "aria-label": `${paper.name}: paper`, children: "Paper" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: paper.code, target: "_blank", rel: "noreferrer", "aria-label": `${paper.name}: code`, children: "Code" })
+        ] })
+      ] })
+    ] }, paper.id)) })
+  ] });
+}
+
+// app/page.tsx
+var import_jsx_runtime2 = __toESM(require_jsx_runtime(), 1);
 var metadata = {
   title: "Pranam Chatterjee",
   description: "Pranam Chatterjee is an Assistant Professor of Bioengineering and Computer and Information Science at the University of Pennsylvania."
@@ -1955,189 +2092,192 @@ var links = [
   }
 ];
 function Home() {
-  return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", { className: "page-shell", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "generative-backdrop", "aria-hidden": "true", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", { className: "gb-band gb-primary" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", { className: "gb-band gb-echo" })
+  return /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("main", { className: "page-shell", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "generative-backdrop", "aria-hidden": "true", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("canvas", { className: "gb-band gb-primary" }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("canvas", { className: "gb-band gb-echo" })
     ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "top-nav", "aria-label": "Primary navigation", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "nav-links", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "#about", children: "About" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.chatterjeelab.com/", target: "_blank", rel: "noreferrer", children: "Lab" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "/pranam-chatterjee-cv.pdf", target: "_blank", rel: "noreferrer", children: "CV" })
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("nav", { className: "top-nav", "aria-label": "Primary navigation", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "nav-links", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "#about", children: "About" }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.chatterjeelab.com/", target: "_blank", rel: "noreferrer", children: "Lab" }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "/pranam-chatterjee-cv.pdf", target: "_blank", rel: "noreferrer", children: "CV" })
     ] }) }),
-    /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "profile", id: "about", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "profile-copy", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "bio", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Hi! I am an Assistant Professor of Bioengineering and Computer and Information Science and the Africk-Lesley Distinguished Scholar of Innovation in Engineering at the University of Pennsylvania. My laboratory, the",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.chatterjeelab.com/", target: "_blank", rel: "noreferrer", children: "Programmable Biology Group" }),
-          ", develops discrete generative models for biological sequence design, and experimentally validates and translates the molecules we generate, going all the way from",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=3aX1lzdpqZ", target: "_blank", rel: "noreferrer", children: "theoretical formulations" }),
-          " through to",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high throughput screens" }),
-          " and ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "in vivo" }),
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.science.org/doi/10.1126/sciadv.aec8271", target: "_blank", rel: "noreferrer", children: "animal models" }),
-          "!"
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "I received my SB (2016), SM (2018), and PhD (2020) at MIT, where I designed",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://news.mit.edu/2020/nature-inspired-crispr-enzymes-expansive-genome-editing-0519", target: "_blank", rel: "noreferrer", children: "new CRISPR proteins" }),
-          " via bioinformatics algorithms for broad-scale genome editing, many of which are being translated to",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.science.org/doi/10.1126/science.adg6518", target: "_blank", rel: "noreferrer", children: "treat genetic diseases" }),
-          ". I subsequently completed a fellowship at Harvard, where I developed",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.sciencedirect.com/science/article/pii/S2667237521001375", target: "_blank", rel: "noreferrer", children: "algorithms to prioritize transcription factors" }),
-          " for",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.embopress.org/doi/full/10.1038/s44319-025-00371-2", target: "_blank", rel: "noreferrer", children: "ovarian cell engineering" }),
-          ". These engineered cells have now enabled improved IVF protocols in the clinic, leading to the",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.forbes.com/sites/alexyork/2024/12/16/this-next-generation-ivf-startup-facilitated-the-birth-of-a-baby-for-the-first-time/", target: "_blank", rel: "noreferrer", children: "healthy births of numerous infants" }),
-          "."
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "I started my own lab at Duke in 2022, where we shifted focus to developing language models, such as",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.science.org/doi/10.1126/sciadv.adr8638", target: "_blank", rel: "noreferrer", children: "PepPrCLIP" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02761-2", target: "_blank", rel: "noreferrer", children: "PepMLM" }),
-          ", that ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("em", { children: "de novo" }),
-          " design peptides capable of binding and degrading undruggable, disordered disease targets, such as oncogenic fusion proteins, viral phosphoproteins, and neurodegenerative protein aggregates. We\u2019ve further used these models to design peptide-guided",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41467-025-58872-6", target: "_blank", rel: "noreferrer", children: "stabilizers" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=oD42Rpe90j", target: "_blank", rel: "noreferrer", children: "phosphatases" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high-throughput perturbation screens" }),
-          " for programmable proteome editing."
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Over the past few years, my students and I have been expanding sequence modeling from target-focused peptide design into multi-objective guidance for discrete diffusion (",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=FQoy1Y1Hd8", target: "_blank", rel: "noreferrer", children: "PepTune" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://arxiv.org/abs/2509.25171", target: "_blank", rel: "noreferrer", children: "TR2-D2" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://arxiv.org/abs/2606.13565", target: "_blank", rel: "noreferrer", children: "A2D2" }),
-          ") and discrete flow matching (",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=8YIMLoHP9J", target: "_blank", rel: "noreferrer", children: "MOG-DFM" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://arxiv.org/abs/2510.00352", target: "_blank", rel: "noreferrer", children: "AReUReDi" }),
-          "). We\u2019ve applied our discrete diffusion formulations to",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://arxiv.org/abs/2605.31296", target: "_blank", rel: "noreferrer", children: "mRNA design" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=RNuC8Nj6rD", target: "_blank", rel: "noreferrer", children: "agonist peptide design" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=0cPAO03FYj", target: "_blank", rel: "noreferrer", children: "small molecule design" }),
-          ", and even",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.1101/2025.07.10.664242v1", target: "_blank", rel: "noreferrer", children: "molecules that sequester heavy metals" }),
-          ", and our discrete flow matching methods for",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.1101/2024.07.31.606098v2", target: "_blank", rel: "noreferrer", children: "motif-specific" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=qN3sOnGDmK", target: "_blank", rel: "noreferrer", children: "isoform-specific" }),
-          " peptide design, as well as",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=629AZsasM7", target: "_blank", rel: "noreferrer", children: "molecular conjugate assembly" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=zQJ0Ll2IR5", target: "_blank", rel: "noreferrer", children: "escape-proof antiviral design" }),
-          "."
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Most recently, inspired in part by our success using protein language models to design molecules, we\u2019ve sought to incorporate biologically-inspired reference processes into generation by developing Schr\xF6dinger Bridge Matching formulations, such as",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=ctq8BfUXWz", target: "_blank", rel: "noreferrer", children: "BranchSBM" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=eVo3hEvMmt", target: "_blank", rel: "noreferrer", children: "EntangledSBM" }),
-          ", and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=oXq76l0g15", target: "_blank", rel: "noreferrer", children: "MadSBM" }),
-          ". Finally, we are broadening potential reference dynamics through pLMs specialized for",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41592-025-02656-9", target: "_blank", rel: "noreferrer", children: "post-translationally modified proteins" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41467-025-56745-6", target: "_blank", rel: "noreferrer", children: "fusion oncoproteins" }),
-          "."
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Complementary to my research program, I have worked to bring computer science and biology closer together. Through organizing AIxBio workshops at ICLR, ICML, and NeurIPS, such as",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.gembio.ai/", target: "_blank", rel: "noreferrer", children: "GEM" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.simbiochem.com/", target: "_blank", rel: "noreferrer", children: "SimBioChem" }),
-          ", and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://bento-neurips.github.io/", target: "_blank", rel: "noreferrer", children: "BeNTo" }),
-          ", I have helped create venues where machine learning researchers and experimental biologists identify shared challenges and develop new collaborations. I have also developed innovative coursework at Penn (",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.coursicle.com/penn/courses/BE/3060/", target: "_blank", rel: "noreferrer", children: "BE 3060" }),
-          " and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: "CIS 6270" }),
-          ") introducing undergraduates, graduate students, and even high school students to this emerging field. Finally, I translate these research advances beyond academia through the founding of several companies, including",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.gametogen.com/", target: "_blank", rel: "noreferrer", children: "Gameto" }),
-          " (",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.bloomberg.com/news/articles/2026-10-27/ferring-signs-1-4-billion-deal-to-buy-gameto-egg-freezing-startup", target: "_blank", rel: "noreferrer", children: "acquired by Ferring Pharmaceuticals" }),
-          "),",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://ubiquitx.com/", target: "_blank", rel: "noreferrer", children: "UbiquiTx" }),
-          ",",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.atombioworks.com/", target: "_blank", rel: "noreferrer", children: "AtomBioworks" }),
-          ", and",
-          " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.koshasciences.com/", target: "_blank", rel: "noreferrer", children: "Kosha Sciences" }),
-          ", which advance fertility technologies, mRNA medicines, and programmable peptide therapeutics. In total, my goal is to develop the core computer science foundations for biological design, translate these algorithms to useful molecules academically and commercially, while also doing great science in fun, supportive, and collaborative environments!"
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Feel free to ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02951-y", target: "_blank", rel: "noreferrer", children: "read more" }),
-          " about my journey and ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "mailto:pranam@upenn.edu", children: "reach out" }),
-          " to collaborate or learn more about our work!"
-        ] })
-      ] }) }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("aside", { className: "profile-side", "aria-label": "Photo and links", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: "headshot", src: "/pranam-headshot.jpeg", alt: "Pranam Chatterjee" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "profile-identity", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", { className: "profile-name", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02951-y", target: "_blank", rel: "noreferrer", children: "Pranam Chatterjee" }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "side-appointment", children: [
-            "Assistant Professor",
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://be.engineering.upenn.edu/", target: "_blank", rel: "noreferrer", children: "Department of Bioengineering" }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
-            "and",
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.cis.upenn.edu/", target: "_blank", rel: "noreferrer", children: "Department of Computer and Information Science" })
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("section", { className: "profile", id: "about", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "profile-copy", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "bio", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "Hi! I am an Assistant Professor of Bioengineering and Computer and Information Science and the Africk-Lesley Distinguished Scholar of Innovation in Engineering at the University of Pennsylvania. My laboratory, the",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.chatterjeelab.com/", target: "_blank", rel: "noreferrer", children: "Programmable Biology Group" }),
+            ", develops discrete generative models for biological sequence design, and experimentally validates and translates the molecules we generate, going all the way from",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=3aX1lzdpqZ", target: "_blank", rel: "noreferrer", children: "theoretical formulations" }),
+            " through to",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high throughput screens" }),
+            " and ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("em", { children: "in vivo" }),
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.science.org/doi/10.1126/sciadv.aec8271", target: "_blank", rel: "noreferrer", children: "animal models" }),
+            "!"
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { className: "side-scholar", children: [
-            "Africk-Lesley Distinguished Scholar of Innovation in Engineering",
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.upenn.edu/", target: "_blank", rel: "noreferrer", children: "University of Pennsylvania" })
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "I received my SB (2016), SM (2018), and PhD (2020) at MIT, where I designed",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://news.mit.edu/2020/nature-inspired-crispr-enzymes-expansive-genome-editing-0519", target: "_blank", rel: "noreferrer", children: "new CRISPR proteins" }),
+            " via bioinformatics algorithms for broad-scale genome editing, many of which are being translated to",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.science.org/doi/10.1126/science.adg6518", target: "_blank", rel: "noreferrer", children: "treat genetic diseases" }),
+            ". I subsequently completed a fellowship at Harvard, where I developed",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.sciencedirect.com/science/article/pii/S2667237521001375", target: "_blank", rel: "noreferrer", children: "algorithms to prioritize transcription factors" }),
+            " for",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.embopress.org/doi/full/10.1038/s44319-025-00371-2", target: "_blank", rel: "noreferrer", children: "ovarian cell engineering" }),
+            ". These engineered cells have now enabled improved IVF protocols in the clinic, leading to the",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.forbes.com/sites/alexyork/2024/12/16/this-next-generation-ivf-startup-facilitated-the-birth-of-a-baby-for-the-first-time/", target: "_blank", rel: "noreferrer", children: "healthy births of numerous infants" }),
+            "."
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "I started my own lab at Duke in 2022, where we shifted focus to developing language models, such as",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.science.org/doi/10.1126/sciadv.adr8638", target: "_blank", rel: "noreferrer", children: "PepPrCLIP" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02761-2", target: "_blank", rel: "noreferrer", children: "PepMLM" }),
+            ", that ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("em", { children: "de novo" }),
+            " design peptides capable of binding and degrading undruggable, disordered disease targets, such as oncogenic fusion proteins, viral phosphoproteins, and neurodegenerative protein aggregates. We\u2019ve further used these models to design peptide-guided",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41467-025-58872-6", target: "_blank", rel: "noreferrer", children: "stabilizers" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=oD42Rpe90j", target: "_blank", rel: "noreferrer", children: "phosphatases" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high-throughput perturbation screens" }),
+            " for programmable proteome editing."
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "Over the past few years, my students and I have been expanding sequence modeling from target-focused peptide design into multi-objective guidance for discrete diffusion (",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=FQoy1Y1Hd8", target: "_blank", rel: "noreferrer", children: "PepTune" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://arxiv.org/abs/2509.25171", target: "_blank", rel: "noreferrer", children: "TR2-D2" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://arxiv.org/abs/2606.13565", target: "_blank", rel: "noreferrer", children: "A2D2" }),
+            ") and discrete flow matching (",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=8YIMLoHP9J", target: "_blank", rel: "noreferrer", children: "MOG-DFM" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://arxiv.org/abs/2510.00352", target: "_blank", rel: "noreferrer", children: "AReUReDi" }),
+            "). We\u2019ve applied our discrete diffusion formulations to",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://arxiv.org/abs/2605.31296", target: "_blank", rel: "noreferrer", children: "mRNA design" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=RNuC8Nj6rD", target: "_blank", rel: "noreferrer", children: "agonist peptide design" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=0cPAO03FYj", target: "_blank", rel: "noreferrer", children: "small molecule design" }),
+            ", and even",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.biorxiv.org/content/10.1101/2025.07.10.664242v1", target: "_blank", rel: "noreferrer", children: "molecules that sequester heavy metals" }),
+            ", and our discrete flow matching methods for",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.biorxiv.org/content/10.1101/2024.07.31.606098v2", target: "_blank", rel: "noreferrer", children: "motif-specific" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=qN3sOnGDmK", target: "_blank", rel: "noreferrer", children: "isoform-specific" }),
+            " peptide design, as well as",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=629AZsasM7", target: "_blank", rel: "noreferrer", children: "molecular conjugate assembly" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=zQJ0Ll2IR5", target: "_blank", rel: "noreferrer", children: "escape-proof antiviral design" }),
+            "."
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "Most recently, inspired in part by our success using protein language models to design molecules, we\u2019ve sought to incorporate biologically-inspired reference processes into generation by developing Schr\xF6dinger Bridge Matching formulations, such as",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=ctq8BfUXWz", target: "_blank", rel: "noreferrer", children: "BranchSBM" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=eVo3hEvMmt", target: "_blank", rel: "noreferrer", children: "EntangledSBM" }),
+            ", and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://openreview.net/forum?id=oXq76l0g15", target: "_blank", rel: "noreferrer", children: "MadSBM" }),
+            ". Finally, we are broadening potential reference dynamics through pLMs specialized for",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41592-025-02656-9", target: "_blank", rel: "noreferrer", children: "post-translationally modified proteins" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41467-025-56745-6", target: "_blank", rel: "noreferrer", children: "fusion oncoproteins" }),
+            "."
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "Complementary to my research program, I have worked to bring computer science and biology closer together. Through organizing AIxBio workshops at ICLR, ICML, and NeurIPS, such as",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.gembio.ai/", target: "_blank", rel: "noreferrer", children: "GEM" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.simbiochem.com/", target: "_blank", rel: "noreferrer", children: "SimBioChem" }),
+            ", and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://bento-neurips.github.io/", target: "_blank", rel: "noreferrer", children: "BeNTo" }),
+            ", I have helped create venues where machine learning researchers and experimental biologists identify shared challenges and develop new collaborations. I have also developed innovative coursework at Penn (",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.coursicle.com/penn/courses/BE/3060/", target: "_blank", rel: "noreferrer", children: "BE 3060" }),
+            " and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: "CIS 6270" }),
+            ") introducing undergraduates, graduate students, and even high school students to this emerging field. Finally, I translate these research advances beyond academia through the founding of several companies, including",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.gametogen.com/", target: "_blank", rel: "noreferrer", children: "Gameto" }),
+            " (",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.bloomberg.com/news/articles/2026-10-27/ferring-signs-1-4-billion-deal-to-buy-gameto-egg-freezing-startup", target: "_blank", rel: "noreferrer", children: "acquired by Ferring Pharmaceuticals" }),
+            "),",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://ubiquitx.com/", target: "_blank", rel: "noreferrer", children: "UbiquiTx" }),
+            ",",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.atombioworks.com/", target: "_blank", rel: "noreferrer", children: "AtomBioworks" }),
+            ", and",
+            " ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.koshasciences.com/", target: "_blank", rel: "noreferrer", children: "Kosha Sciences" }),
+            ", which advance fertility technologies, mRNA medicines, and programmable peptide therapeutics. In total, my goal is to develop the core computer science foundations for biological design, translate these algorithms to useful molecules academically and commercially, while also doing great science in fun, supportive, and collaborative environments!"
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { children: [
+            "Feel free to ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02951-y", target: "_blank", rel: "noreferrer", children: "read more" }),
+            " about my journey and ",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "mailto:pranam@upenn.edu", children: "reach out" }),
+            " to collaborate or learn more about our work!"
           ] })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "icon-links", children: links.map((link) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(Publications, {})
+      ] }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("aside", { className: "profile-side", "aria-label": "Photo and links", children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("img", { className: "headshot", src: "/pranam-headshot.jpeg", alt: "Pranam Chatterjee" }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "profile-identity", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("h1", { className: "profile-name", children: /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.nature.com/articles/s41587-025-02951-y", target: "_blank", rel: "noreferrer", children: "Pranam Chatterjee" }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { className: "side-appointment", children: [
+            "Assistant Professor",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://be.engineering.upenn.edu/", target: "_blank", rel: "noreferrer", children: "Department of Bioengineering" }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
+            "and",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.cis.upenn.edu/", target: "_blank", rel: "noreferrer", children: "Department of Computer and Information Science" })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("p", { className: "side-scholar", children: [
+            "Africk-Lesley Distinguished Scholar of Innovation in Engineering",
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { href: "https://www.upenn.edu/", target: "_blank", rel: "noreferrer", children: "University of Pennsylvania" })
+          ] })
+        ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("div", { className: "icon-links", children: links.map((link) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)(
           "a",
           {
             className: "icon-link",
@@ -2146,40 +2286,40 @@ function Home() {
             rel: link.href.startsWith("mailto:") ? void 0 : "noreferrer",
             "aria-label": link.label,
             title: link.label,
-            children: link.icon ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { className: link.imageClass, src: link.icon, alt: "" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: link.textIcon })
+            children: link.icon ? /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("img", { className: link.imageClass, src: link.icon, alt: "" }) : /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: link.textIcon })
           },
           link.label
         )) }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "sidebar-details", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "sidebar-section", "aria-labelledby": "contact-heading", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "contact-heading", children: "Contact information" }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("address", { children: [
+        /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "sidebar-details", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("section", { className: "sidebar-section", "aria-labelledby": "contact-heading", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("h2", { id: "contact-heading", children: "Contact information" }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("address", { children: [
               "One uCity Square, Room 1012",
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
               "25 North 38th Street",
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("br", {}),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("br", {}),
               "Philadelphia, PA 19104"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "phone-link", href: "tel:+17064422715", children: "Phone: +1 706 442 2715" })
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("a", { className: "phone-link", href: "tel:+17064422715", children: "Phone: +1 706 442 2715" })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "sidebar-section courses", "aria-labelledby": "courses-heading", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "courses-heading", children: "Courses" }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { href: "https://www.coursicle.com/penn/courses/BE/3060/", target: "_blank", rel: "noreferrer", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "BE 3060" }),
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("section", { className: "sidebar-section courses", "aria-labelledby": "courses-heading", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("h2", { id: "courses-heading", children: "Courses" }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("a", { href: "https://www.coursicle.com/penn/courses/BE/3060/", target: "_blank", rel: "noreferrer", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: "BE 3060" }),
               "Cell Engineering"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "CIS 6270" }),
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: "CIS 6270" }),
               "Discrete Generative Models"
             ] })
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "sidebar-section students", "aria-labelledby": "students-heading", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "students-heading", children: "Current Students" }),
-            team_default.map((group) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "student-group", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: group.title }),
-              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", { children: group.members.map((member) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "student-link", href: member.href, target: "_blank", rel: "noreferrer", children: [
-                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: member.image, alt: "", width: "40", height: "40", loading: "lazy", decoding: "async" }),
-                /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+          /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("section", { className: "sidebar-section students", "aria-labelledby": "students-heading", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("h2", { id: "students-heading", children: "Current Students" }),
+            team_default.map((group) => /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("div", { className: "student-group", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("h3", { children: group.title }),
+              /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("ul", { children: group.members.map((member) => /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("a", { className: "student-link", href: member.href, target: "_blank", rel: "noreferrer", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("img", { src: member.image, alt: "", width: "40", height: "40", loading: "lazy", decoding: "async" }),
+                /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("span", { children: [
                   member.name,
                   member.degree ? `, ${member.degree}` : ""
                 ] })
@@ -2189,9 +2329,9 @@ function Home() {
         ] })
       ] })
     ] }),
-    /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("footer", { children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "\xA9 2026 Pranam Chatterjee" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "University of Pennsylvania" })
+    /* @__PURE__ */ (0, import_jsx_runtime2.jsxs)("footer", { children: [
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: "\xA9 2026 Pranam Chatterjee" }),
+      /* @__PURE__ */ (0, import_jsx_runtime2.jsx)("span", { children: "University of Pennsylvania" })
     ] })
   ] });
 }
