@@ -1748,6 +1748,168 @@ var require_jsx_runtime = __commonJS({
   }
 });
 
+// app/team.json
+var team_default = [
+  {
+    title: "Lab Manager",
+    members: [
+      {
+        name: "Cynthia Rong",
+        degree: "",
+        href: "https://www.linkedin.com/in/cynthia-rong/",
+        image: "/team-cynthia-rong.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_0151f2be04ba42ecaa3d83321a6a649f~mv2.jpg/v1/fill/w_184,h_184,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cynthia-rong.jpg"
+      }
+    ]
+  },
+  {
+    title: "Postdocs",
+    members: [
+      {
+        name: "Lin Zhao",
+        degree: "PhD",
+        href: "https://www.linkedin.com/in/lin-zhao-ph-d-b0249924a/",
+        image: "/team-lin-zhao.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_e00bcde80de14bf186a2d4686730f5d5~mv2.jpeg/v1/crop/x_301,y_0,w_2642,h_2649/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Zhaolin%20photo%20for%20website.jpeg"
+      },
+      {
+        name: "Liz Mahood",
+        degree: "PhD",
+        href: "https://www.linkedin.com/in/elizabethmahood/",
+        image: "/team-liz-mahood.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_981594a14b4c4eab8d0f1c4d7404a194~mv2.jpg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/liz-mahood.jpg"
+      },
+      {
+        name: "Ryan Chow",
+        degree: "MD PhD",
+        href: "https://www.linkedin.com/in/ryan-chow-48387581/",
+        image: "/team-ryan-chow.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_3ce9e76f39eb478ca30c8d8db372fb5f~mv2.jpg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/ryan-chow.jpg"
+      },
+      {
+        name: "Yinuo Zhang",
+        degree: "PhD",
+        href: "https://www.linkedin.com/in/yinuozhang98/",
+        image: "/team-yinuo-zhang.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_1b1f5b07a74e4b84884721e774ce85a9~mv2.jpg/v1/crop/x_177,y_25,w_552,h_553/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/yinuo-photo_edited.jpg"
+      }
+    ]
+  },
+  {
+    title: "PhD Students",
+    members: [
+      {
+        name: "Lauren Hong",
+        degree: "",
+        href: "https://www.linkedin.com/in/lauren-hong-387847174/",
+        image: "/team-lauren-hong.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_2ac106f557984946a04194a9f9378089~mv2.jpg/v1/crop/x_166,y_154,w_842,h_844/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/460182168_884477796649181_6772262966124204201_n.jpg"
+      },
+      {
+        name: "Sophie Vincoff",
+        degree: "",
+        href: "https://www.linkedin.com/in/sophia-vincoff-185192146/",
+        image: "/team-sophie-vincoff.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_f85f83f2f84e4747bf77db1d06353de3~mv2.jpg/v1/crop/x_413,y_564,w_728,h_727/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/sophie.jpg"
+      },
+      {
+        name: "Tian Wang",
+        degree: "",
+        href: "https://www.chatterjeelab.com/",
+        image: "/team-tian-wang.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_797d7330ac8542fe8bd9f19a07bf4bda~mv2.jpg/v1/crop/x_248,y_401,w_1015,h_1014/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/459420410_1582157042675967_4612086312510024069_n.jpg"
+      },
+      {
+        name: "Meg Taylor",
+        degree: "",
+        href: "https://www.linkedin.com/in/megthescientist/",
+        image: "/team-meg-taylor.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_89fb443af5924725bfafbae68e699e99~mv2.jpg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/meg-taylor.jpg"
+      },
+      {
+        name: "Tong Chen",
+        degree: "",
+        href: "https://www.linkedin.com/in/tong-chen-86b7172a0/",
+        image: "/team-tong-chen.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_3c3da8e6716a449799d0ccea54606b41~mv2.jpg/v1/crop/x_69,y_0,w_1903,h_1903/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/456348936_8836897773006365_5807445588104376799_n.jpg"
+      },
+      {
+        name: "Aastha Pal",
+        degree: "",
+        href: "https://www.linkedin.com/in/aasthapal/",
+        image: "/team-aastha-pal.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_52108455f3854191ac3e8b1d70bc5f1f~mv2.jpeg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/aastha.jpeg"
+      },
+      {
+        name: "Rosie Zhang",
+        degree: "",
+        href: "https://www.linkedin.com/in/rosie-zhang-9051b2206/",
+        image: "/team-rosie-zhang.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_84d9f59715c449929b2dc00b58c6e578~mv2.jpeg/v1/crop/x_65,y_28,w_637,h_637/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/rosie.jpeg"
+      }
+    ]
+  },
+  {
+    title: "Masters Students",
+    members: [
+      {
+        name: "Sumi Kimura",
+        degree: "",
+        href: "https://www.linkedin.com/in/sumi-kimura-364527262/",
+        image: "/team-sumi-kimura.png",
+        sourceImage: "https://static.wixstatic.com/media/e77831_24dd2556ec954df6be02d77f77edecab~mv2.png/v1/crop/x_556,y_819,w_515,h_515/fill/w_180,h_180,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/96EB77B5-7229-4109-BCC7-78F729207ACA.png"
+      }
+    ]
+  },
+  {
+    title: "Undergraduate Students",
+    members: [
+      {
+        name: "Sophia Tang",
+        degree: "",
+        href: "https://www.linkedin.com/in/sophia-tang-05",
+        image: "/team-sophia-tang.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_18fd861f0ef741d9807c95d180bcc9b4~mv2.jpg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/sophia-tang.jpg"
+      },
+      {
+        name: "Shrey Goel",
+        degree: "",
+        href: "https://www.linkedin.com/in/shrey-goel-998b15263/",
+        image: "/team-shrey-goel.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_6d27f39028824bb1992ce0e84adbb4fe~mv2.jpeg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/1674855145525.jpeg"
+      },
+      {
+        name: "Divya Srijay",
+        degree: "",
+        href: "https://www.linkedin.com/in/divya-srijay-720984292/",
+        image: "/team-divya-srijay.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_57a6d021d1a84ee8ac6cf4a82a28abf8~mv2.jpg/v1/crop/x_92,y_92,w_541,h_541/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/divya_edited.jpg"
+      },
+      {
+        name: "Bobo Li",
+        degree: "",
+        href: "https://www.linkedin.com/in/bobo-li-109a94263/",
+        image: "/team-bobo-li.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_b4669409cdff4f6bbac94384d3336ea2~mv2.jpg/v1/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/bobo-li.jpg"
+      },
+      {
+        name: "Fiona Yan",
+        degree: "",
+        href: "https://www.linkedin.com/in/fiona-yan-699521197/",
+        image: "/team-fiona-yan.png",
+        sourceImage: "https://static.wixstatic.com/media/e77831_344f56f2bf3741b4b9087d0d254ff960~mv2.png/v1/fill/w_180,h_180,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fiona.png"
+      },
+      {
+        name: "Navya Nori",
+        degree: "",
+        href: "https://www.linkedin.com/in/navya-nori-95438534a",
+        image: "/team-navya-nori.jpg",
+        sourceImage: "https://static.wixstatic.com/media/e77831_336e553f504840a4846a23fb3b8a50b7~mv2.jpeg/v1/crop/x_179,y_125,w_442,h_442/fill/w_180,h_180,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/navya.jpeg"
+      }
+    ]
+  }
+];
+
 // app/page.tsx
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
 var metadata = {
@@ -1758,7 +1920,7 @@ var links = [
   {
     label: "Lab",
     href: "https://www.chatterjeelab.com/",
-    icon: "/lab-logo.jpg",
+    icon: "/lab-logo.png",
     imageClass: "lab-logo-icon"
   },
   {
@@ -2010,6 +2172,19 @@ function Home() {
               /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "CIS 6270" }),
               "Discrete Generative Models"
             ] })
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "sidebar-section students", "aria-labelledby": "students-heading", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "students-heading", children: "Current Students" }),
+            team_default.map((group) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "student-group", children: [
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", { children: group.title }),
+              /* @__PURE__ */ (0, import_jsx_runtime.jsx)("ul", { children: group.members.map((member) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("li", { children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { className: "student-link", href: member.href, target: "_blank", rel: "noreferrer", children: [
+                /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: member.image, alt: "", width: "40", height: "40", loading: "lazy", decoding: "async" }),
+                /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { children: [
+                  member.name,
+                  member.degree ? `, ${member.degree}` : ""
+                ] })
+              ] }) }, member.name)) })
+            ] }, group.title))
           ] })
         ] })
       ] })
