@@ -1792,53 +1792,11 @@ var links = [
     textIcon: "CV"
   }
 ];
-var peptideSequence = ["M", "K", "T", "L", "V", "P", "A", "G"];
 function Home() {
   return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", { className: "page-shell", children: [
     /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "generative-backdrop", "aria-hidden": "true", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "flow-field", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "source-distribution", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "source-ring source-ring-one" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "source-ring source-ring-two" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "source-ring source-ring-three" }),
-          Array.from({ length: 12 }, (_, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: `source-point source-point-${index + 1}` }, `source-${index}`))
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "trajectory trajectory-one" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "trajectory trajectory-two" }),
-        Array.from({ length: 6 }, (_, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: `flow-particle flow-particle-${index + 1}` }, `particle-${index}`)),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "target-distribution", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "target-mode target-mode-one", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {})
-          ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "target-mode target-mode-two", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {}),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {})
-          ] }),
-          Array.from({ length: 10 }, (_, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: `target-point target-point-${index + 1}` }, `target-${index}`))
-        ] })
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "sequence-emergence", children: peptideSequence.map((token, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { className: "sequence-residue", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "noise-grain noise-grain-one" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "noise-grain noise-grain-two" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "noise-grain noise-grain-three" }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("b", { children: token })
-      ] }, `${token}-${index}`)) }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "binding-vignette", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "target-protein", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "protein-lobe protein-lobe-one" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "protein-lobe protein-lobe-two" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "protein-lobe protein-lobe-three" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "binding-pocket" }),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", { className: "contact-wave" })
-        ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "binding-peptide", children: peptideSequence.slice(0, 6).map((token, index) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", { className: "binding-residue", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("i", {}),
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("b", { children: token })
-        ] }, `binding-${token}-${index}`)) })
-      ] })
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", { className: "gb-band gb-primary" }),
+      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", { className: "gb-band gb-echo" })
     ] }),
     /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", { className: "top-nav", "aria-label": "Primary navigation", children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "nav-links", children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "#about", children: "About" }),
@@ -1853,7 +1811,7 @@ function Home() {
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.chatterjeelab.com/", target: "_blank", rel: "noreferrer", children: "Programmable Biology Group" }),
           ", develops discrete generative models for biological sequence design, and experimentally validates and translates the molecules we generate, going all the way from",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=ctq8BfUXWz", target: "_blank", rel: "noreferrer", children: "theoretical formulations" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=3aX1lzdpqZ", target: "_blank", rel: "noreferrer", children: "theoretical formulations" }),
           " through to",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high throughput screens" }),
@@ -1898,7 +1856,7 @@ function Home() {
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=oD42Rpe90j", target: "_blank", rel: "noreferrer", children: "phosphatases" }),
           " and",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=5Mo6zUUzta", target: "_blank", rel: "noreferrer", children: "high-throughput perturbation screens" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.biorxiv.org/content/10.64898/2026.08.24.746873v1", target: "_blank", rel: "noreferrer", children: "high-throughput perturbation screens" }),
           " for programmable proteome editing."
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
@@ -1935,19 +1893,19 @@ function Home() {
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=qN3sOnGDmK", target: "_blank", rel: "noreferrer", children: "isoform-specific" }),
           " peptide design, as well as",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=1vKF8i02vh", target: "_blank", rel: "noreferrer", children: "molecular conjugate assembly" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=629AZsasM7", target: "_blank", rel: "noreferrer", children: "molecular conjugate assembly" }),
           " and",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=zQJ0Ll2IR5", target: "_blank", rel: "noreferrer", children: "escape-proof antiviral design" }),
           "."
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Most recently, inspired in part by our success using protein language models to design molecules, we\u2019ve sought to incorporate biologically-inspired reference processes into generation by developing Schr\xF6dinger bridge matching formulations, such as",
+          "Most recently, inspired in part by our success using protein language models to design molecules, we\u2019ve sought to incorporate biologically-inspired reference processes into generation by developing Schr\xF6dinger Bridge Matching formulations, such as",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=ctq8BfUXWz", target: "_blank", rel: "noreferrer", children: "BranchSBM" }),
           ",",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=R2xmp4Esf1", target: "_blank", rel: "noreferrer", children: "EntangledSBM" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=eVo3hEvMmt", target: "_blank", rel: "noreferrer", children: "EntangledSBM" }),
           ", and",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://openreview.net/forum?id=oXq76l0g15", target: "_blank", rel: "noreferrer", children: "MadSBM" }),
@@ -1960,7 +1918,7 @@ function Home() {
           "."
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
-          "Complementary to my research program, I have worked to bring computer science and biology closer together. Through organizing AIxBio workshops at ICLR and ICML, such as",
+          "Complementary to my research program, I have worked to bring computer science and biology closer together. Through organizing AIxBio workshops at ICLR, ICML, and NeurIPS, such as",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.gembio.ai/", target: "_blank", rel: "noreferrer", children: "GEM" }),
           ",",
@@ -1973,17 +1931,22 @@ function Home() {
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.coursicle.com/penn/courses/BE/3060/", target: "_blank", rel: "noreferrer", children: "BE 3060" }),
           " and",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.coursicle.com/penn/courses/CIS/6270/", target: "_blank", rel: "noreferrer", children: "CIS 6270" }),
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: "CIS 6270" }),
           ") introducing undergraduates, graduate students, and even high school students to this emerging field. Finally, I translate these research advances beyond academia through the founding of several companies, including",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.gametogen.com/", target: "_blank", rel: "noreferrer", children: "Gameto" }),
+          " (",
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.bloomberg.com/news/articles/2026-10-27/ferring-signs-1-4-billion-deal-to-buy-gameto-egg-freezing-startup", target: "_blank", rel: "noreferrer", children: "acquired by Ferring Pharmaceuticals" }),
+          "),",
+          " ",
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://ubiquitx.com/", target: "_blank", rel: "noreferrer", children: "UbiquiTx" }),
           ",",
           " ",
           /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.atombioworks.com/", target: "_blank", rel: "noreferrer", children: "AtomBioworks" }),
           ", and",
           " ",
-          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://ubiquitx.com/", target: "_blank", rel: "noreferrer", children: "UbiquiTx" }),
-          ", which advance fertility technologies, mRNA medicines, and programmable peptide therapeutics, respectively. In total, my goal is to develop the core computer science foundations for biological design, translate these algorithms to useful molecules academically and commercially, while also doing great science in fun, supportive, and collaborative environments!"
+          /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { href: "https://www.koshasciences.com/", target: "_blank", rel: "noreferrer", children: "Kosha Sciences" }),
+          ", which advance fertility technologies, mRNA medicines, and programmable peptide therapeutics. In total, my goal is to develop the core computer science foundations for biological design, translate these algorithms to useful molecules academically and commercially, while also doing great science in fun, supportive, and collaborative environments!"
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", { children: [
           "Feel free to ",
@@ -2043,7 +2006,7 @@ function Home() {
               /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "BE 3060" }),
               "Cell Engineering"
             ] }),
-            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { href: "https://www.coursicle.com/penn/courses/CIS/6270/", target: "_blank", rel: "noreferrer", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", { href: "https://cis6270.github.io/", target: "_blank", rel: "noreferrer", children: [
               /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "CIS 6270" }),
               "Discrete Generative Models"
             ] })
