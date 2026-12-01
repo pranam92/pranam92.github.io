@@ -2019,10 +2019,7 @@ var publications_default = [
 var import_jsx_runtime = __toESM(require_jsx_runtime(), 1);
 function Publications() {
   return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("section", { className: "publications-panel", "aria-labelledby": "publications-heading", children: [
-    /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("header", { className: "publications-header", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "publications-heading", children: "Recent Publications" }),
-      /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", { className: "motion-toggle", type: "button", "aria-pressed": "false", hidden: true, children: "Pause animations" })
-    ] }),
+    /* @__PURE__ */ (0, import_jsx_runtime.jsx)("header", { className: "publications-header", children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", { id: "publications-heading", children: "Recent Publications" }) }),
     /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "publications-scroll", tabIndex: 0, role: "region", "aria-label": "Recent publications, scroll to browse all ten papers", children: publications_default.map((paper) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("article", { className: "publication", "data-paper": paper.id, children: [
       /* @__PURE__ */ (0, import_jsx_runtime.jsx)("a", { className: "publication-preview", href: paper.paper, target: "_blank", rel: "noreferrer", "aria-label": `Read ${paper.name}`, children: paper.animated ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("video", { "data-src": `/papers/${paper.id}.mp4`, poster: `/papers/${paper.id}.jpg`, muted: true, loop: true, playsInline: true, preload: "none", "aria-label": `${paper.name} research animation` }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", { src: `/papers/${paper.id}.jpg`, alt: `${paper.name} research overview`, loading: "lazy" }) }),
       /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { className: "publication-info", children: [
